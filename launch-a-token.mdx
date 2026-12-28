@@ -1,0 +1,24 @@
+---
+title: "Launch a token"
+description: "Name, ticker, logo, fee recipient, fee split and an optional dev buy."
+---
+
+<Steps>
+  <Step title="Identity">
+    Enter a token name and ticker and upload a logo (PNG, JPG, WEBP or GIF, up to 2 MB; square, 512–1024 px works best — over 1024 px is rejected). Add a description of up to 500 bytes and optional Website, X and Telegram links. These start as a local draft in your browser; after launch you publish them on-chain in the metadata registry from the token page, so every visitor sees the same token page.
+  </Step>
+  <Step title="Fee recipient and split">
+    Choose the fee recipient wallet that receives the creator share — it can be a different wallet from the creator. Then split the creator side of the 1% trade fee with three sliders: **Creator**, **Holders**, and **Buyback & burn**. The sliders must total 100%. The launch page shows a worked example on 100 EGLD of volume before you confirm.
+  </Step>
+  <Step title="Optional dev buy">
+    Add an EGLD amount to buy your own token on the curve as part of the launch. The page estimates the tokens received, the share of supply, and the resulting price and market cap.
+  </Step>
+  <Step title="Review and launch">
+    Launching costs a **$1 launch fee in EGLD**, priced from the on-chain EGLD/USD oracle rate (refreshed when the market moves more than 2% and at least hourly; launches pause if the oracle price is over an hour old), plus **0.05 EGLD** for ESDT issuance, plus your optional dev buy and network gas. The launch fee is quoted exactly: if the EGLD price rises before your transaction lands, the launch reverts rather than charging you more than the quoted amount.
+  </Step>
+  <Step title="Finalize (second signature)">
+    Launching is two signatures with the same wallet. The first issues the ESDT and leaves your launch pending; the second, **Finalize launch**, opens the bonding curve, reserves the xExchange pair, and executes your dev buy. Only the creator can finalize, and until you do, the curve does not trade and your next launch is blocked. You can instead cancel the pending launch for a refund of the launch fee and dev buy (the 0.05 EGLD issuance cost is sunk). After finalizing, publish your logo, description and links from the token page — that metadata publish is one more transaction you sign.
+  </Step>
+</Steps>
+
+Supply is fixed at 1 billion tokens: 80% on the curve, 20% reserved for graduation. See [Token economics](/token-economics).

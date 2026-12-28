@@ -1,0 +1,22 @@
+---
+title: "Token economics"
+description: "1 billion supply, 400 EGLD virtual reserve, graduation at 1,000 EGLD real reserve."
+---
+
+| Parameter | Value |
+|---|---|
+| Total supply | 1,000,000,000 (1B) |
+| On the bonding curve | 800,000,000 (80%) |
+| Reserved for graduation pool | 200,000,000 (20%) |
+| Virtual reserve | 400 EGLD |
+| Starting price | 0.0000005 EGLD |
+| Starting market cap | 500 EGLD |
+| Graduation | 1,000 EGLD real reserve |
+| Launch fee | $1 in EGLD at the on-chain oracle price |
+| ESDT issuance | 0.05 EGLD |
+| Trade fee | 1% (see [Trading fees](/trading-fees)) |
+| Anti-snipe tax | None |
+
+The curve is constant-product: price is set by the ratio between the EGLD reserve (virtual plus real) and the tokens remaining on the curve. Because the virtual reserve starts the curve at a real price, the first buys already move the market cap, and the graduation market cap lands at roughly 6,125 EGLD.
+
+The launch fee is priced in USD and paid in EGLD: at EGLD $2.50 the fee is 0.4 EGLD; at EGLD $5 it is 0.2 EGLD. The price comes from an on-chain oracle that refreshes when the market moves more than 2% and at least hourly, so the fee can differ slightly from exactly $1 at the spot market price. If the oracle price is over an hour old, launches pause rather than charge a guessed fee. USD values shown on the site use the same oracle price.

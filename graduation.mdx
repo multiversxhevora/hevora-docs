@@ -1,0 +1,13 @@
+---
+title: "Graduation"
+description: "At 1,000 EGLD real reserve the token moves to xExchange and the LP is locked permanently."
+---
+
+When a buy pushes a token's curve to **1,000 EGLD of real reserve**, it graduates automatically — no separate trigger transaction is needed in the UI. Platform automation then performs the graduation steps on-chain over the following keeper cycles; trading on the curve stops once the threshold is crossed, and the token page shows the pair once graduation completes. The steps run through the launchpad contract:
+
+1. A TOKEN/WEGLD pair is created on the xExchange router.
+2. The LP token is issued and local roles are set.
+3. The pool is seeded with the collected EGLD reserve and the reserved tokens, priced at the curve spot; any excess tokens are burned so the pool opens at the curve price.
+4. The minimum LP needed to enable swapping is locked for the xExchange enable period, then returned to the launchpad. The rest of the LP stays in the launchpad contract **permanently**: there is no withdraw or unlock function, and the LP is **not burned** — it is locked, so pool fees can still be harvested for the creator, holders and buyback.
+
+After graduation, trading continues in the public xExchange pool and aggregators can route to it. Pool fees accumulate in the pool and are harvested into the same claimable balances, split exactly as set at launch.

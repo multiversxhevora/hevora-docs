@@ -1,0 +1,19 @@
+---
+title: "How it works"
+description: "Launch on the curve, trade with fee sharing, then graduate to xExchange with locked liquidity."
+---
+
+<Steps>
+  <Step title="Launch">
+    The creator picks a name, ticker, logo, description and links, sets a fee recipient, and splits the creator side of the fee between creator, holders, and buyback & burn with three sliders that must total 100%. Launching costs a $1 launch fee paid in EGLD at the on-chain oracle EGLD price (refreshed when the market moves more than 2% and at least hourly), plus the 0.05 EGLD ESDT issuance cost. An optional dev buy can be included. Launching takes two signatures: the first issues the token, the second (finalize, creator-only) opens the curve and executes the dev buy; logo, description and links are then published on-chain from the token page.
+  </Step>
+  <Step title="Trade on the bonding curve">
+    800 million tokens (80% of supply) trade on a constant-product curve with a 400 EGLD virtual reserve. The starting price is 0.0000005 EGLD per token, a starting market cap of 500 EGLD. Buys push the price up the curve; sells bring it back down. Every trade pays the 1% fee described in [Trading fees](/trading-fees).
+  </Step>
+  <Step title="Graduate to xExchange">
+    When a buy pushes the curve to 1,000 EGLD of real reserve, the token graduates automatically. The launchpad creates a TOKEN/WEGLD pair on xExchange, seeds it with the collected reserve and the reserved 200 million tokens (priced at the curve spot; any excess is burned), and locks the LP permanently. Trading then continues in the public pool — see [Graduation](/graduation).
+  </Step>
+  <Step title="Claim fees from your profile">
+    Creator fees go to the fee recipient the creator chose. Holder sharing accrues to holders in proportion to their balance. Both are claimed from the profile page, including pool fees after graduation. See [Claim fees](/claim-fees).
+  </Step>
+</Steps>

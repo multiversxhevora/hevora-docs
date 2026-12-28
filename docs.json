@@ -1,0 +1,47 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "HEVORA",
+  "description": "HEVORA documentation: the MultiversX bonding-curve launchpad, the 1% trade fee and its creator / holder / buyback split, graduation to xExchange with permanently locked LP, and profile claims, explained.",
+  "colors": {
+    "primary": "#8b5cf6",
+    "light": "#f97316",
+    "dark": "#0b0714"
+  },
+  "favicon": "/favicon.png",
+  "logo": {
+    "dark": "/logo/dark.png"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "introduction",
+          "what-is-hevora",
+          "how-it-works"
+        ]
+      },
+      {
+        "group": "User Guide",
+        "pages": [
+          "connect-wallet",
+          "launch-a-token",
+          "trade-tokens",
+          "token-profile",
+          "claim-fees"
+        ]
+      },
+      {
+        "group": "Protocol",
+        "pages": [
+          "token-economics",
+          "trading-fees",
+          "graduation",
+          "contracts",
+          "faq"
+        ]
+      }
+    ]
+  }
+}

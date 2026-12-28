@@ -1,0 +1,39 @@
+---
+title: "Contracts"
+description: "Official HEVORA contract addresses on MultiversX mainnet."
+---
+
+<Note>
+  HEVORA is live on **MultiversX mainnet**. The addresses below are the official mainnet contracts. Verify them here before interacting with a contract directly, and beware of lookalike sites or tokens.
+</Note>
+
+| Contract | Mainnet address |
+|---|---|
+| Launchpad | [`erd1qqqqqqqqqqqqqpgqye3a4uh8w4d5u0zt5rkmecsz6za3zxwpz82sa0ypfh`](https://explorer.multiversx.com/accounts/erd1qqqqqqqqqqqqqpgqye3a4uh8w4d5u0zt5rkmecsz6za3zxwpz82sa0ypfh) |
+| Metadata registry | [`erd1qqqqqqqqqqqqqpgq6cwuga8utzfqrj045sfp64ulj0ew6e0az82sayvenn`](https://explorer.multiversx.com/accounts/erd1qqqqqqqqqqqqqpgq6cwuga8utzfqrj045sfp64ulj0ew6e0az82sayvenn) |
+| Profile registry | [`erd1qqqqqqqqqqqqqpgqpqv4zfa9akgega8mfl2euqc3d52ytsd7z82s2pngwh`](https://explorer.multiversx.com/accounts/erd1qqqqqqqqqqqqqpgqpqv4zfa9akgega8mfl2euqc3d52ytsd7z82s2pngwh) |
+
+- The **launchpad** issues the ESDT, runs the bonding curve, splits fees, holds claimable balances, and performs graduation and pool-fee harvesting. It is non-upgradeable: its code cannot be changed after deployment.
+- The **metadata registry** stores each token's logo, description and links. Only the token's creator can write, and links are validated on-chain.
+- The **profile registry** stores profile pictures and banners. Only the wallet owner can write their own profile.
+
+Graduation uses the official xExchange router
+[`erd1qqqqqqqqqqqqqpgqq66xk9gfr4esuhem3jru86wg5hvp33a62jps2fy57p`](https://explorer.multiversx.com/accounts/erd1qqqqqqqqqqqqqpgqq66xk9gfr4esuhem3jru86wg5hvp33a62jps2fy57p)
+and pairs tokens against WEGLD (`WEGLD-bd4d79`).
+
+## Official token and links
+
+- Official token: **Hevora ($HEVORA)** — token ID `HEVORA-6f1a26`, launched on the launchpad above.
+- Website: [hevora.xyz](https://hevora.xyz) · Docs: [docs.hevora.xyz](https://docs.hevora.xyz) · X: [@HevoraX](https://x.com/HevoraX)
+
+## Legacy deployment
+
+AuroraCat ($AURCAT) was launched on the previous launchpad deployment and remains live and tradeable there. The website routes its trades and fee claims to the legacy contracts. New launches use the current launchpad above.
+
+| Contract | Mainnet address |
+|---|---|
+| Legacy launchpad | [`erd1qqqqqqqqqqqqqpgq3n9r6sh5u7ttxncvlmkec7atg6vpasq7z82smadl5n`](https://explorer.multiversx.com/accounts/erd1qqqqqqqqqqqqqpgq3n9r6sh5u7ttxncvlmkec7atg6vpasq7z82smadl5n) |
+| Legacy metadata registry | [`erd1qqqqqqqqqqqqqpgqt5968c0q2qx9lhhkuwarzz08m3m2qp5rz82seanpwx`](https://explorer.multiversx.com/accounts/erd1qqqqqqqqqqqqqpgqt5968c0q2qx9lhhkuwarzz08m3m2qp5rz82seanpwx) |
+| Legacy token | AuroraCat — token ID `AURCAT-a42166` |
+
+Always verify contract addresses from this page before interacting with a contract directly.

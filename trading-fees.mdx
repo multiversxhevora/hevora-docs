@@ -1,0 +1,24 @@
+---
+title: "Trading fees"
+description: "1% per trade: 30% protocol, 70% creator side split by the creator's sliders."
+---
+
+Every buy and sell on the curve pays a **1% fee**:
+
+- **30% of the fee** (0.3% of the trade) goes to the protocol.
+- **70% of the fee** (0.7% of the trade) is the creator side, split between **creator**, **holders**, and **buyback & burn** by the sliders the creator set at launch.
+
+Worked example — sliders at Creator 35% / Holders 35% / Buyback 30%, on 100 EGLD of volume:
+
+| Recipient | Amount |
+|---|---|
+| Protocol | 0.300 EGLD |
+| Creator (fee recipient) | 0.245 EGLD |
+| Holders | 0.245 EGLD |
+| Buyback & burn | 0.210 EGLD |
+
+- **Creator** share accrues to the fee recipient and is claimed from the profile.
+- **Holders** share accrues per token held and is claimed from the profile.
+- **Buyback & burn** buys the token from the curve (or the pool after graduation) and burns it, permanently reducing supply.
+
+After graduation, the xExchange pool fee is harvested and split with the same proportions. There is no anti-snipe tax and no graduation fee.

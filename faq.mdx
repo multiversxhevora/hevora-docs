@@ -1,0 +1,36 @@
+---
+title: "FAQ"
+description: "Common questions about launching, fees, graduation and claims."
+---
+
+## Is HEVORA on mainnet?
+
+Yes. HEVORA is live on MultiversX mainnet at [hevora.xyz](https://hevora.xyz). The official contract addresses are in [Contracts](/contracts) — verify them there before interacting with any contract directly.
+
+## How much does it cost to launch?
+
+A $1 launch fee paid in EGLD at the on-chain oracle EGLD price (refreshed when the market moves more than 2% and at least hourly), plus 0.05 EGLD ESDT issuance, plus network gas, plus any optional dev buy.
+
+## Who receives the creator fees?
+
+The fee recipient wallet chosen at launch. It can be different from the creator wallet. Rotation is two contract calls — the current recipient proposes the new wallet and the new wallet accepts — and there is no rotate button in the UI yet.
+
+## How does holder sharing work?
+
+The holders' share of every trade fee accrues in proportion to token balances. It waits in your profile Rewards tab until you claim it; you pay the claim gas.
+
+## What happens at graduation?
+
+At 1,000 EGLD of real curve reserve, the token graduates to an xExchange TOKEN/WEGLD pool seeded with the reserve and the reserved 20% of supply. The LP is locked permanently in the launchpad — never burned, never withdrawable — and pool fees keep flowing to creator, holders and buyback through harvesting.
+
+## Is there an anti-snipe tax?
+
+No. The normal 1% fee applies from the first buy.
+
+## Can the creator change the fee split later?
+
+No. The sliders are set at launch and enforced by the contract, including after graduation.
+
+## Can I update my token's logo and links?
+
+Yes. The creator can publish updated metadata from the token page; it is stored on-chain and shown to everyone.
